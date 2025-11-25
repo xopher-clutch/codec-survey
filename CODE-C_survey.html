@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CODE-C Integrative Survey</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+  }
+  th {
+    background-color: #f2f2f2;
+  }
+  .trait-header {
+    background-color: #e6f7ff;
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+<h1>CODE-C Integrative Survey</h1>
+<p>
+  Please respond to the following statements by selecting a number from 1 to 5 that best reflects your agreement.<br>
+  1 = Strongly Disagree, 5 = Strongly Agree.
+</p>
+
+<!-- Removed onsubmit here; JS will handle submit -->
+<form id="codecSurvey">
+  <p>
+    <label>
+      Leader / Manager Name:<br>
+      <input type="text" name="Leader" placeholder="e.g., Jordan Smith">
+    </label>
+  </p>
+
+  <p>
+    <label>
+      Team / Department:<br>
+      <input type="text" name="Team" placeholder="e.g., Data & Insights, Region 1, etc.">
+    </label>
+  </p>
+
+<table>
+<tr>
+  <th>Trait</th>
+  <th>Item</th>
+  <th>1</th>
+  <th>2</th>
+  <th>3</th>
+  <th>4</th>
+  <th>5</th>
+</tr>
+
+<!-- CURIOSITY -->
+<tr>
+  <td class="trait-header">Curiosity</td>
+  <td>I actively seek out new information and experiences.</td>
+  <td><input type="radio" name="C1" value="1" required></td>
+  <td><input type="radio" name="C1" value="2" required></td>
+  <td><input type="radio" name="C1" value="3" required></td>
+  <td><input type="radio" name="C1" value="4" required></td>
+  <td><input type="radio" name="C1" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Curiosity</td>
+  <td>I enjoy exploring unfamiliar ideas or topics.</td>
+  <td><input type="radio" name="C2" value="1" required></td>
+  <td><input type="radio" name="C2" value="2" required></td>
+  <td><input type="radio" name="C2" value="3" required></td>
+  <td><input type="radio" name="C2" value="4" required></td>
+  <td><input type="radio" name="C2" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Curiosity</td>
+  <td>I am comfortable trying something I have never done before.</td>
+  <td><input type="radio" name="C3" value="1" required></td>
+  <td><input type="radio" name="C3" value="2" required></td>
+  <td><input type="radio" name="C3" value="3" required></td>
+  <td><input type="radio" name="C3" value="4" required></td>
+  <td><input type="radio" name="C3" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Curiosity</td>
+  <td>I ask questions to deepen my understanding of things.</td>
+  <td><input type="radio" name="C4" value="1" required></td>
+  <td><input type="radio" name="C4" value="2" required></td>
+  <td><input type="radio" name="C4" value="3" required></td>
+  <td><input type="radio" name="C4" value="4" required></td>
+  <td><input type="radio" name="C4" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Curiosity</td>
+  <td>When presented with something unknown, I feel excited rather than hesitant.</td>
+  <td><input type="radio" name="C5" value="1" required></td>
+  <td><input type="radio" name="C5" value="2" required></td>
+  <td><input type="radio" name="C5" value="3" required></td>
+  <td><input type="radio" name="C5" value="4" required></td>
+  <td><input type="radio" name="C5" value="5" required></td>
+</tr>
+
+<!-- OPTIMISM -->
+<tr>
+  <td class="trait-header">Optimism</td>
+  <td>I expect good things to happen even when faced with difficulties.</td>
+  <td><input type="radio" name="O1" value="1" required></td>
+  <td><input type="radio" name="O1" value="2" required></td>
+  <td><input type="radio" name="O1" value="3" required></td>
+  <td><input type="radio" name="O1" value="4" required></td>
+  <td><input type="radio" name="O1" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Optimism</td>
+  <td>I believe that setbacks are temporary and that things will work out.</td>
+  <td><input type="radio" name="O2" value="1" required></td>
+  <td><input type="radio" name="O2" value="2" required></td>
+  <td><input type="radio" name="O2" value="3" required></td>
+  <td><input type="radio" name="O2" value="4" required></td>
+  <td><input type="radio" name="O2" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Optimism</td>
+  <td>I see opportunities in challenges that others might consider problems.</td>
+  <td><input type="radio" name="O3" value="1" required></td>
+  <td><input type="radio" name="O3" value="2" required></td>
+  <td><input type="radio" name="O3" value="3" required></td>
+  <td><input type="radio" name="O3" value="4" required></td>
+  <td><input type="radio" name="O3" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Optimism</td>
+  <td>I tend to think positively about the future.</td>
+  <td><input type="radio" name="O4" value="1" required></td>
+  <td><input type="radio" name="O4" value="2" required></td>
+  <td><input type="radio" name="O4" value="3" required></td>
+  <td><input type="radio" name="O4" value="4" required></td>
+  <td><input type="radio" name="O4" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Optimism</td>
+  <td>I stay hopeful about achieving my goals despite obstacles.</td>
+  <td><input type="radio" name="O5" value="1" required></td>
+  <td><input type="radio" name="O5" value="2" required></td>
+  <td><input type="radio" name="O5" value="3" required></td>
+  <td><input type="radio" name="O5" value="4" required></td>
+  <td><input type="radio" name="O5" value="5" required></td>
+</tr>
+
+<!-- DRIVE -->
+<tr>
+  <td class="trait-header">Drive</td>
+  <td>I persist in tasks even when they become challenging.</td>
+  <td><input type="radio" name="D1" value="1" required></td>
+  <td><input type="radio" name="D1" value="2" required></td>
+  <td><input type="radio" name="D1" value="3" required></td>
+  <td><input type="radio" name="D1" value="4" required></td>
+  <td><input type="radio" name="D1" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Drive</td>
+  <td>I set long-term goals and stick with them until they are achieved.</td>
+  <td><input type="radio" name="D2" value="1" required></td>
+  <td><input type="radio" name="D2" value="2" required></td>
+  <td><input type="radio" name="D2" value="3" required></td>
+  <td><input type="radio" name="D2" value="4" required></td>
+  <td><input type="radio" name="D2" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Drive</td>
+  <td>I feel passionate about what I do and put extra effort into it.</td>
+  <td><input type="radio" name="D3" value="1" required></td>
+  <td><input type="radio" name="D3" value="2" required></td>
+  <td><input type="radio" name="D3" value="3" required></td>
+  <td><input type="radio" name="D3" value="4" required></td>
+  <td><input type="radio" name="D3" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Drive</td>
+  <td>I keep working toward my goals even when progress is slow.</td>
+  <td><input type="radio" name="D4" value="1" required></td>
+  <td><input type="radio" name="D4" value="2" required></td>
+  <td><input type="radio" name="D4" value="3" required></td>
+  <td><input type="radio" name="D4" value="4" required></td>
+  <td><input type="radio" name="D4" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Drive</td>
+  <td>I push myself to achieve high standards in my work or studies.</td>
+  <td><input type="radio" name="D5" value="1" required></td>
+  <td><input type="radio" name="D5" value="2" required></td>
+  <td><input type="radio" name="D5" value="3" required></td>
+  <td><input type="radio" name="D5" value="4" required></td>
+  <td><input type="radio" name="D5" value="5" required></td>
+</tr>
+
+<!-- EVOLVE -->
+<tr>
+  <td class="trait-header">Evolve</td>
+  <td>I adapt quickly to new situations or changes in my environment.</td>
+  <td><input type="radio" name="E1" value="1" required></td>
+  <td><input type="radio" name="E1" value="2" required></td>
+  <td><input type="radio" name="E1" value="3" required></td>
+  <td><input type="radio" name="E1" value="4" required></td>
+  <td><input type="radio" name="E1" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Evolve</td>
+  <td>I am open to learning from mistakes and changing my approach.</td>
+  <td><input type="radio" name="E2" value="1" required></td>
+  <td><input type="radio" name="E2" value="2" required></td>
+  <td><input type="radio" name="E2" value="3" required></td>
+  <td><input type="radio" name="E2" value="4" required></td>
+  <td><input type="radio" name="E2" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Evolve</td>
+  <td>I feel comfortable adopting new technologies or methods.</td>
+  <td><input type="radio" name="E3" value="1" required></td>
+  <td><input type="radio" name="E3" value="2" required></td>
+  <td><input type="radio" name="E3" value="3" required></td>
+  <td><input type="radio" name="E3" value="4" required></td>
+  <td><input type="radio" name="E3" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Evolve</td>
+  <td>I actively seek feedback to improve myself.</td>
+  <td><input type="radio" name="E4" value="1" required></td>
+  <td><input type="radio" name="E4" value="2" required></td>
+  <td><input type="radio" name="E4" value="3" required></td>
+  <td><input type="radio" name="E4" value="4" required></td>
+  <td><input type="radio" name="E4" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Evolve</td>
+  <td>When circumstances change unexpectedly, I adjust my plans easily.</td>
+  <td><input type="radio" name="E5" value="1" required></td>
+  <td><input type="radio" name="E5" value="2" required></td>
+  <td><input type="radio" name="E5" value="3" required></td>
+  <td><input type="radio" name="E5" value="4" required></td>
+  <td><input type="radio" name="E5" value="5" required></td>
+</tr>
+
+<!-- CONNECTION (note: now using CN1..CN5 to match Apps Script) -->
+<tr>
+  <td class="trait-header">Connection</td>
+  <td>I feel comfortable collaborating with others to reach a common goal.</td>
+  <td><input type="radio" name="CN1" value="1" required></td>
+  <td><input type="radio" name="CN1" value="2" required></td>
+  <td><input type="radio" name="CN1" value="3" required></td>
+  <td><input type="radio" name="CN1" value="4" required></td>
+  <td><input type="radio" name="CN1" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Connection</td>
+  <td>I build and maintain supportive relationships with colleagues or peers.</td>
+  <td><input type="radio" name="CN2" value="1" required></td>
+  <td><input type="radio" name="CN2" value="2" required></td>
+  <td><input type="radio" name="CN2" value="3" required></td>
+  <td><input type="radio" name="CN2" value="4" required></td>
+  <td><input type="radio" name="CN2" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Connection</td>
+  <td>I trust that my team values my input and ideas.</td>
+  <td><input type="radio" name="CN3" value="1" required></td>
+  <td><input type="radio" name="CN3" value="2" required></td>
+  <td><input type="radio" name="CN3" value="3" required></td>
+  <td><input type="radio" name="CN3" value="4" required></td>
+  <td><input type="radio" name="CN3" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Connection</td>
+  <td>I reach out to others when I need help or advice.</td>
+  <td><input type="radio" name="CN4" value="1" required></td>
+  <td><input type="radio" name="CN4" value="2" required></td>
+  <td><input type="radio" name="CN4" value="3" required></td>
+  <td><input type="radio" name="CN4" value="4" required></td>
+  <td><input type="radio" name="CN4" value="5" required></td>
+</tr>
+<tr>
+  <td class="trait-header">Connection</td>
+  <td>I make an effort to understand and include people from different backgrounds.</td>
+  <td><input type="radio" name="CN5" value="1" required></td>
+  <td><input type="radio" name="CN5" value="2" required></td>
+  <td><input type="radio" name="CN5" value="3" required></td>
+  <td><input type="radio" name="CN5" value="4" required></td>
+  <td><input type="radio" name="CN5" value="5" required></td>
+</tr>
+
+</table>
+
+<br>
+<button type="submit">Submit</button>
+</form>
+
+<div id="result" style="margin-top:20px;"></div>
+
+<script>
+  // 👉 1. PASTE YOUR GOOGLE APPS SCRIPT WEB APP URL HERE
+  const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxgTuGjiSlRm5iWc91ljYC-mAr4_2q70xlq7S3aOzc2c7qj_X1946_jBTIkc_sV3XvK/exec';
+
+  // 👉 2. Map item IDs to CODE-C traits (must match input name="...")
+  const itemTraitMap = {
+    C1: 'Curiosity', C2: 'Curiosity', C3: 'Curiosity', C4: 'Curiosity', C5: 'Curiosity',
+    O1: 'Optimism', O2: 'Optimism', O3: 'Optimism', O4: 'Optimism', O5: 'Optimism',
+    D1: 'Drive',    D2: 'Drive',    D3: 'Drive',    D4: 'Drive',    D5: 'Drive',
+    E1: 'Evolve',   E2: 'Evolve',   E3: 'Evolve',   E4: 'Evolve',   E5: 'Evolve',
+    CN1: 'Connection', CN2: 'Connection', CN3: 'Connection', CN4: 'Connection', CN5: 'Connection'
+  };
+
+  const traits = ['Curiosity', 'Optimism', 'Drive', 'Evolve', 'Connection'];
+
+  function submitCodecForm(event) {
+    event.preventDefault();
+
+    const form = document.getElementById('codecSurvey');
+    const formData = new FormData(form);
+
+    // 👉 Compute trait scores
+    const traitScores = {};
+    const traitCounts = {};
+    traits.forEach(trait => {
+      traitScores[trait] = 0;
+      traitCounts[trait] = 0;
+    });
+
+    for (const [key, value] of formData.entries()) {
+      const trait = itemTraitMap[key];
+      if (trait && value) {
+        const numeric = parseInt(value, 10);
+        if (!isNaN(numeric)) {
+          traitScores[trait] += numeric;
+          traitCounts[trait] += 1;
+        }
+      }
+    }
+
+    const avgScores = {};
+    traits.forEach(trait => {
+      avgScores[trait] = traitCounts[trait]
+        ? (traitScores[trait] / traitCounts[trait])
+        : null;
+    });
+
+    // 👉 Attach scores so they’re also saved in the Sheet
+    traits.forEach(trait => {
+      if (avgScores[trait] !== null) {
+        formData.append(trait + '_score', avgScores[trait].toFixed(2));
+      }
+    });
+
+    // 👉 Send data to Google Apps Script
+    fetch(APPS_SCRIPT_URL, {
+      method: 'POST',
+      body: formData
+    })
+      .then(response => response.json())
+      .then(data => {
+        let htmlOutput = '<h3>Thank you! Your responses have been recorded.</h3>';
+        htmlOutput += '<h4>Your CODE-C scores (1–5 scale):</h4><ul>';
+        traits.forEach(trait => {
+          if (avgScores[trait] !== null) {
+            htmlOutput += '<li><strong>' + trait + ':</strong> ' +
+                          avgScores[trait].toFixed(2) + '</li>';
+          }
+        });
+        htmlOutput += '</ul>';
+
+        const resultDiv = document.getElementById('result');
+        resultDiv.innerHTML = htmlOutput;
+
+        // Optional: lock form after submit
+        Array.from(form.elements).forEach(el => el.disabled = true);
+      })
+      .catch(err => {
+        console.error(err);
+        const resultDiv = document.getElementById('result');
+        resultDiv.innerHTML =
+          '<p>There was an error saving your response. Please try again later.</p>';
+      });
+
+    return false;
+  }
+
+  // 👉 Attach handler when page loads
+  window.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('codecSurvey');
+    if (form) {
+      form.addEventListener('submit', submitCodecForm);
+    }
+  });
+</script>
+
+</body>
+</html>
